@@ -1,0 +1,783 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<JClicProject name="prelit_09b_sil" version="0.1.3">
+ <settings>
+  <title>prelit_01A_sil</title>
+  <revision description="created" date="2/4/26" />
+  <descriptors />
+  <meta_langs>es</meta_langs>
+  <descriptions>
+   <description language="es" />
+  </descriptions>
+  <license type="by-nc-sa" url="https://creativecommons.org/licenses/by-nc-sa/4.0" />
+ </settings>
+ <sequence>
+  <item id="start" name="01" />
+  <item name="02" />
+  <item name="03" />
+  <item name="04" />
+  <item name="05" />
+  <item name="06" />
+  <item name="07" />
+  <item name="08" />
+  <item name="09" />
+  <item name="10" />
+  <item name="11" />
+  <item name="12" />
+  <item name="13" />
+  <item name="14" />
+  <item name="15" />
+ </sequence>
+ <activities>
+  <activity class="@panels.InformationScreen" name="01" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style borderStroke="0.7" markerStroke="5.0">
+      <color background="0xFFFFCC" />
+     </style>
+    </cell>
+   </messages>
+   <settings margin="8" report="false">
+    <container bgColor="0xFFFFCC">
+     <counters time="false" actions="false" score="false" />
+    </container>
+    <window bgColor="0xFFFFCC" border="true" />
+    <skin file="@simple.xml" />
+   </settings>
+   <cells rows="1" cols="1" border="true" image="52.png">
+    <style />
+    <shaper class="@Rectangular" cols="1" rows="1" />
+   </cells>
+  </activity>
+  <activity class="@panels.InformationScreen" name="02" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style>
+      <color background="0xFFFFCC" />
+     </style>
+     <p>Toca cada una de las frutas y verduras para escuchar su nombre.</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="false">
+    <container bgColor="0xFFFFCC">
+     <counters time="false" actions="false" score="false" />
+    </container>
+    <window bgColor="0xFFFFCC" border="true" />
+    <skin file="@simple.xml" />
+   </settings>
+   <cells rows="2" cols="3" cellWidth="342.0" cellHeight="408.0" border="true">
+    <style shadow="true">
+     <font family="Comic Sans MS" size="72" bold="true" />
+     <color background="0xFFFFFF" shadow="0xCCCCCC" alternative="0xFFFFCC" />
+    </style>
+    <shaper class="@Rectangular" cols="3" rows="2" />
+    <cell txtAlign="middle,bottom" imgAlign="middle,top" image="piña-resized.jpg">
+     <media type="PLAY_AUDIO" level="1" file="piña.mp3" />
+     <p>piña</p>
+    </cell>
+    <cell txtAlign="middle,bottom" image="manzana-resized.jpg">
+     <media type="PLAY_AUDIO" level="1" file="manzana.mp3" />
+     <p>manzana</p>
+    </cell>
+    <cell txtAlign="middle,bottom" image="Quelite-resized.jpg">
+     <media type="PLAY_AUDIO" level="1" file="quelite.mp3" />
+     <p>quelite</p>
+    </cell>
+    <cell txtAlign="middle,bottom" image="Aguacate.png">
+     <media type="PLAY_AUDIO" level="1" file="aguacate.mp3" />
+     <p>aguacate</p>
+    </cell>
+    <cell txtAlign="middle,bottom" image="Calabaza-resized.jpg">
+     <media type="PLAY_AUDIO" level="1" file="calabaza.mp3" />
+     <p>calabaza</p>
+    </cell>
+    <cell txtAlign="middle,bottom" image="mango-resized.jpg">
+     <media type="PLAY_AUDIO" level="1" file="mango.mp3" />
+     <p>mango</p>
+    </cell>
+   </cells>
+  </activity>
+  <activity class="@memory.MemoryGame" name="03" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style>
+      <color background="0xFFFFCC" />
+     </style>
+     <p>Encuentra los pares de cada fruta y verdura.</p>
+    </cell>
+    <cell type="final">
+     <style>
+      <color background="0xFFFFCC" />
+     </style>
+     <p>¡Muy bien!</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="true" reportActions="false">
+    <container bgColor="0xFFFFCC">
+     <counters time="false" actions="false" score="false" />
+    </container>
+    <window bgColor="0xFFFFCC" border="true" />
+    <skin file="@simple.xml" />
+   </settings>
+   <cells rows="2" cols="3" cellWidth="334.0" cellHeight="394.0" border="true" id="primary">
+    <style shadow="true">
+     <font family="Comic Sans MS" size="72" bold="true" />
+     <color background="0xFFFFFF" shadow="0xCCCCCC" />
+    </style>
+    <shaper class="@Rectangular" cols="3" rows="2" />
+    <cell txtAlign="middle,bottom" imgAlign="middle,top" image="piña-resized.jpg">
+     <media type="PLAY_AUDIO" level="1" file="piña.mp3" />
+     <p>piña</p>
+    </cell>
+    <cell txtAlign="middle,bottom" imgAlign="middle,top" image="manzana-resized.jpg">
+     <media type="PLAY_AUDIO" level="1" file="manzana.mp3" />
+     <p>manzana</p>
+    </cell>
+    <cell txtAlign="middle,bottom" image="Quelite-resized.jpg">
+     <media type="PLAY_AUDIO" level="1" file="quelite.mp3" />
+     <p>quelite</p>
+    </cell>
+    <cell txtAlign="middle,bottom" image="Aguacate.png">
+     <media type="PLAY_AUDIO" level="1" file="aguacate.mp3" />
+     <p>aguacate</p>
+    </cell>
+    <cell txtAlign="middle,bottom" image="Calabaza-resized.jpg">
+     <media type="PLAY_AUDIO" level="1" file="calabaza.mp3" />
+     <p>calabaza</p>
+    </cell>
+    <cell txtAlign="middle,bottom" image="mango-resized.jpg">
+     <media type="PLAY_AUDIO" level="1" file="mango.mp3" />
+     <p>mango</p>
+    </cell>
+   </cells>
+   <scramble times="31" />
+   <layout position="AB" />
+  </activity>
+  <activity class="@associations.SimpleAssociation" name="04" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style>
+      <color background="0xFFFFCC" />
+     </style>
+     <p>Escucha y relaciona cada fruta y verdura con su nombre.</p>
+    </cell>
+    <cell type="final">
+     <style>
+      <color background="0xFFFFCC" />
+     </style>
+     <p>¡Muy bien!</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="true" reportActions="false">
+    <container bgColor="0xFFFFCC">
+     <counters time="false" actions="false" score="false" />
+    </container>
+    <window bgColor="0xFFFFCC" border="true" />
+    <skin file="@simple.xml" />
+   </settings>
+   <cells rows="2" cols="3" cellWidth="358.0" cellHeight="252.0" border="true" id="primary">
+    <style>
+     <color background="0xFFFFFF" />
+    </style>
+    <shaper class="@Rectangular" cols="3" rows="2" />
+    <cell image="piña-resized.jpg">
+     <media type="PLAY_AUDIO" level="1" file="piña.mp3" />
+    </cell>
+    <cell image="manzana-resized.jpg">
+     <media type="PLAY_AUDIO" level="1" file="manzana.mp3" />
+    </cell>
+    <cell image="Quelite-resized.jpg">
+     <media type="PLAY_AUDIO" level="1" file="quelite.mp3" />
+    </cell>
+    <cell image="Aguacate.png">
+     <media type="PLAY_AUDIO" level="1" file="aguacate.mp3" />
+    </cell>
+    <cell image="Calabaza-resized.jpg">
+     <media type="PLAY_AUDIO" level="1" file="calabaza.mp3" />
+    </cell>
+    <cell image="mango-resized.jpg">
+     <media type="PLAY_AUDIO" level="1" file="mango.mp3" />
+    </cell>
+   </cells>
+   <cells rows="2" cols="3" cellWidth="260.0" cellHeight="69.0" border="true" id="secondary">
+    <style>
+     <font family="Comic Sans MS" size="82" />
+     <color background="0xFFFFFF" />
+    </style>
+    <shaper class="@Rectangular" cols="3" rows="2" />
+    <cell>
+     <p>piña</p>
+    </cell>
+    <cell>
+     <p>manzana</p>
+    </cell>
+    <cell>
+     <p>quelite</p>
+    </cell>
+    <cell>
+     <p>aguacate</p>
+    </cell>
+    <cell>
+     <p>calabaza</p>
+    </cell>
+    <cell>
+     <p>mango</p>
+    </cell>
+   </cells>
+   <scramble times="31" primary="true" secondary="true" />
+   <layout position="AUB" />
+  </activity>
+  <activity class="@associations.ComplexAssociation" name="05" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style>
+      <color background="0xFFFFCC" />
+     </style>
+     <p>Relaciona la fruta o verdura con su nombre.</p>
+    </cell>
+    <cell type="final">
+     <style>
+      <color background="0xFFFFCC" />
+     </style>
+     <p>¡Muy bien!</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="false">
+    <container bgColor="0xFFFFCC">
+     <counters time="false" actions="false" score="false" />
+    </container>
+    <window bgColor="0xFFFFCC" border="true" />
+    <skin file="@simple.xml" />
+   </settings>
+   <cells rows="1" cols="1" cellWidth="668.0" cellHeight="495.0" border="true" id="primary">
+    <style>
+     <color background="0xFFFFFF" />
+    </style>
+    <shaper class="@Rectangular" cols="1" rows="1" />
+    <cell id="0" image="piña-resized.jpg">
+     <media type="PLAY_AUDIO" level="1" file="piña.mp3" />
+    </cell>
+   </cells>
+   <cells rows="3" cols="1" cellWidth="505.0" cellHeight="132.0" border="true" id="secondary">
+    <style>
+     <font family="Comic Sans MS" size="72" />
+     <color background="0xFFFFFF" />
+    </style>
+    <shaper class="@Rectangular" cols="1" rows="3" />
+    <cell>
+     <p>piña</p>
+    </cell>
+    <cell>
+     <p>manzana</p>
+    </cell>
+    <cell>
+     <p>quelite</p>
+    </cell>
+   </cells>
+   <scramble times="31" primary="false" secondary="true" />
+   <layout position="AB" />
+  </activity>
+  <activity class="@associations.ComplexAssociation" name="06" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style>
+      <color background="0xFFFFCC" />
+     </style>
+     <p>Relaciona la fruta o verdura con su nombre.</p>
+    </cell>
+    <cell type="final">
+     <style>
+      <color background="0xFFFFCC" />
+     </style>
+     <p>¡Muy bien!</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="true" reportActions="false">
+    <container bgColor="0xFFFFCC">
+     <counters time="false" actions="false" score="false" />
+    </container>
+    <window bgColor="0xFFFFCC" border="true" />
+    <skin file="@simple.xml" />
+   </settings>
+   <cells rows="1" cols="1" cellWidth="668.0" cellHeight="495.0" border="true" id="primary">
+    <style>
+     <font family="Comic Sans MS" size="72" />
+     <color background="0xFFFFFF" />
+    </style>
+    <shaper class="@Rectangular" cols="1" rows="1" />
+    <cell id="0" image="Aguacate.png">
+     <media type="PLAY_AUDIO" level="1" file="aguacate.mp3" />
+    </cell>
+   </cells>
+   <cells rows="3" cols="1" cellWidth="505.0" cellHeight="132.0" border="true" id="secondary">
+    <style>
+     <font family="Comic Sans MS" size="72" />
+     <color background="0xFFFFFF" />
+    </style>
+    <shaper class="@Rectangular" cols="1" rows="3" />
+    <cell>
+     <p>aguacate</p>
+    </cell>
+    <cell>
+     <p>calabaza</p>
+    </cell>
+    <cell>
+     <p>mango</p>
+    </cell>
+   </cells>
+   <scramble times="31" primary="true" secondary="true" />
+   <layout position="AB" />
+  </activity>
+  <activity class="@associations.ComplexAssociation" name="07" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style>
+      <color background="0xFFFFCC" />
+     </style>
+     <p>Relaciona la fruta o verdura con su nombre.</p>
+    </cell>
+    <cell type="final">
+     <style>
+      <color background="0xFFFFCC" />
+     </style>
+     <p>¡Muy bien!</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="true" reportActions="false">
+    <container bgColor="0xFFFFCC">
+     <counters time="false" actions="false" score="false" />
+    </container>
+    <window bgColor="0xFFFFCC" border="true" />
+    <skin file="@simple.xml" />
+   </settings>
+   <cells rows="1" cols="1" cellWidth="668.0" cellHeight="495.0" border="true" id="primary">
+    <style>
+     <font family="Comic Sans MS" size="58" />
+     <color background="0xFFFFFF" />
+    </style>
+    <shaper class="@Rectangular" cols="1" rows="1" />
+    <cell id="0" txtAlign="right,middle" image="manzana-resized.jpg">
+     <media type="PLAY_AUDIO" level="1" file="manzana.mp3" />
+    </cell>
+   </cells>
+   <cells rows="3" cols="1" cellWidth="505.0" cellHeight="132.0" border="true" id="secondary">
+    <style>
+     <font family="Comic Sans MS" size="72" />
+     <color background="0xFFFFFF" />
+    </style>
+    <shaper class="@Rectangular" cols="1" rows="3" />
+    <cell>
+     <p>manzana</p>
+    </cell>
+    <cell>
+     <p>quelite</p>
+    </cell>
+    <cell>
+     <p>aguacate</p>
+    </cell>
+   </cells>
+   <scramble times="31" primary="true" secondary="true" />
+   <layout position="AB" />
+  </activity>
+  <activity class="@associations.SimpleAssociation" name="08" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style>
+      <color background="0xFFFFCC" />
+     </style>
+     <p>Completa los nombres de las frutas y verduras con las letras disponibles.</p>
+    </cell>
+    <cell type="final">
+     <style>
+      <color background="0xFFFFCC" />
+     </style>
+     <p>¡Muy bien!</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="true" reportActions="false">
+    <container bgColor="0xFFFFCC">
+     <counters time="false" actions="false" score="false" />
+    </container>
+    <window bgColor="0xFFFFCC" border="true" />
+    <skin file="@simple.xml" />
+   </settings>
+   <cells rows="1" cols="3" cellWidth="320.0" cellHeight="632.0" border="true" id="primary">
+    <style>
+     <font family="Comic Sans MS" size="82" />
+     <color background="0xFFFFFF" />
+    </style>
+    <shaper class="@Rectangular" cols="3" rows="1" />
+    <cell id="0" txtAlign="middle,bottom" imgAlign="middle,top" image="piña-resized.jpg">
+     <media type="PLAY_AUDIO" level="1" file="piña.mp3" />
+     <p>_iña</p>
+    </cell>
+    <cell id="0" txtAlign="middle,bottom" imgAlign="left,middle" image="manzana-resized.jpg">
+     <media type="PLAY_AUDIO" level="1" file="manzana.mp3" />
+     <p>_anzana</p>
+    </cell>
+    <cell txtAlign="middle,bottom" image="Quelite-resized.jpg">
+     <media type="PLAY_AUDIO" level="1" file="quelite.mp3" />
+     <p>quelit_</p>
+    </cell>
+   </cells>
+   <cells rows="1" cols="3" cellWidth="348.0" cellHeight="141.0" border="true" id="secondary">
+    <style>
+     <font family="Comic Sans MS" size="72" />
+     <color background="0xFFFFFF" />
+    </style>
+    <shaper class="@Rectangular" cols="3" rows="1" />
+    <cell>
+     <p>p</p>
+    </cell>
+    <cell>
+     <p>m</p>
+    </cell>
+    <cell>
+     <p>e</p>
+    </cell>
+   </cells>
+   <scramble times="31" primary="true" secondary="true" />
+   <layout position="AUB" />
+  </activity>
+  <activity class="@associations.SimpleAssociation" name="09" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style>
+      <color background="0xFFFFCC" />
+     </style>
+     <p>Completa los nombres de las frutas y verduras con las letras disponibles.</p>
+    </cell>
+    <cell type="final">
+     <style>
+      <color background="0xFFFFCC" />
+     </style>
+     <p>¡Muy bien!</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="true" reportActions="false">
+    <container bgColor="0xFFFFCC">
+     <counters time="false" actions="false" score="false" />
+    </container>
+    <window bgColor="0xFFFFCC" border="true" />
+    <skin file="@simple.xml" />
+   </settings>
+   <cells rows="1" cols="3" cellWidth="357.0" cellHeight="653.0" border="true" id="primary">
+    <style>
+     <font family="Comic Sans MS" size="72" />
+     <color background="0xFFFFFF" />
+    </style>
+    <shaper class="@Rectangular" cols="3" rows="1" />
+    <cell txtAlign="middle,bottom" image="Aguacate.png">
+     <media type="PLAY_AUDIO" level="1" file="aguacate.mp3" />
+     <p>_guacate</p>
+    </cell>
+    <cell txtAlign="middle,bottom" image="Calabaza-resized.jpg">
+     <media type="PLAY_AUDIO" level="1" file="calabaza.mp3" />
+     <p>_alabaza</p>
+    </cell>
+    <cell txtAlign="middle,bottom" image="mango-resized.jpg">
+     <media type="PLAY_AUDIO" level="1" file="mango.mp3" />
+     <p>mang_</p>
+    </cell>
+   </cells>
+   <cells rows="1" cols="3" cellWidth="348.0" cellHeight="141.0" border="true" id="secondary">
+    <style>
+     <font family="Comic Sans MS" size="72" />
+     <color background="0xFFFFFF" />
+    </style>
+    <shaper class="@Rectangular" cols="3" rows="1" />
+    <cell>
+     <p>a</p>
+    </cell>
+    <cell>
+     <p>c</p>
+    </cell>
+    <cell>
+     <p>o</p>
+    </cell>
+   </cells>
+   <scramble times="31" primary="true" secondary="true" />
+   <layout position="AUB" />
+  </activity>
+  <activity class="@puzzles.ExchangePuzzle" name="10" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style>
+      <color background="0xFFFFCC" />
+     </style>
+     <media type="PLAY_AUDIO" level="1" file="manzana.mp3" />
+     <p>Ordena el nombre de la fruta o verdura.</p>
+    </cell>
+    <cell type="final">
+     <style>
+      <color background="0xFFFFCC" />
+     </style>
+     <p>¡Muy bien!</p>
+    </cell>
+   </messages>
+   <settings margin="8" dragCells="true" report="true" reportActions="false">
+    <container bgColor="0xFFFFCC">
+     <counters time="false" actions="false" score="false" />
+    </container>
+    <window bgColor="0xFFFFCC" border="true" />
+    <skin file="@simple.xml" />
+   </settings>
+   <cells rows="1" cols="3" cellWidth="500.0" cellHeight="355.0" border="true">
+    <style>
+     <font family="Comic Sans MS" size="100" />
+     <color background="0xFFFFFF" />
+    </style>
+    <shaper class="@Rectangular" cols="3" rows="1" />
+    <cell>
+     <p>man</p>
+    </cell>
+    <cell>
+     <p>za</p>
+    </cell>
+    <cell>
+     <p>na</p>
+    </cell>
+   </cells>
+   <scramble times="31" />
+  </activity>
+  <activity class="@puzzles.ExchangePuzzle" name="11" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style>
+      <color background="0xFFFFCC" />
+     </style>
+     <media type="PLAY_AUDIO" level="1" file="aguacate.mp3" />
+     <p>Ordena el nombre de la fruta o verdura.</p>
+    </cell>
+    <cell type="final">
+     <style>
+      <color background="0xFFFFCC" />
+     </style>
+     <p>¡Muy bien!</p>
+    </cell>
+   </messages>
+   <settings margin="8" dragCells="true" report="true" reportActions="false">
+    <container bgColor="0xFFFFCC">
+     <counters time="false" actions="false" score="false" />
+    </container>
+    <window bgColor="0xFFFFCC" border="true" />
+    <skin file="@simple.xml" />
+   </settings>
+   <cells rows="1" cols="4" cellWidth="500.0" cellHeight="355.0" border="true">
+    <style>
+     <font family="Comic Sans MS" size="100" />
+     <color background="0xFFFFFF" />
+    </style>
+    <shaper class="@Rectangular" cols="4" rows="1" />
+    <cell imgAlign="middle,top">
+     <p>a</p>
+    </cell>
+    <cell imgAlign="middle,top">
+     <p>gua</p>
+    </cell>
+    <cell>
+     <p>ca</p>
+    </cell>
+    <cell>
+     <p>te</p>
+    </cell>
+   </cells>
+   <scramble times="31" />
+  </activity>
+  <activity class="@puzzles.ExchangePuzzle" name="12" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style>
+      <color background="0xFFFFCC" />
+     </style>
+     <media type="PLAY_AUDIO" level="1" file="calabaza.mp3" />
+     <p>Ordena el nombre de la fruta o verdura.</p>
+    </cell>
+    <cell type="final">
+     <style>
+      <color background="0xFFFFCC" />
+     </style>
+     <p>¡Muy bien!</p>
+    </cell>
+   </messages>
+   <settings margin="8" dragCells="true" report="true" reportActions="false">
+    <container bgColor="0xFFFFCC">
+     <counters time="false" actions="false" score="false" />
+    </container>
+    <window bgColor="0xFFFFCC" border="true" />
+    <skin file="@simple.xml" />
+   </settings>
+   <cells rows="1" cols="4" cellWidth="549.0" cellHeight="372.0" border="true">
+    <style>
+     <font family="Comic Sans MS" size="110" />
+     <color background="0xFFFFFF" />
+    </style>
+    <shaper class="@Rectangular" cols="4" rows="1" />
+    <cell id="0">
+     <p>ca</p>
+    </cell>
+    <cell>
+     <p>la</p>
+    </cell>
+    <cell>
+     <p>ba</p>
+    </cell>
+    <cell>
+     <p>za</p>
+    </cell>
+   </cells>
+   <scramble times="31" />
+  </activity>
+  <activity class="@text.WrittenAnswer" name="13" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style>
+      <color background="0xFFFFCC" />
+     </style>
+     <p>Escribe las letras que faltan para completar el nombre de la fruta o verdura.</p>
+    </cell>
+    <cell type="final">
+     <style>
+      <color background="0xFFFFCC" />
+     </style>
+     <p>¡Muy bien!</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="true" reportActions="false">
+    <container bgColor="0xFFFFCC">
+     <counters time="false" actions="false" score="false" />
+    </container>
+    <window bgColor="0xFFFFCC" border="true" />
+    <skin file="@simple.xml" />
+   </settings>
+   <cells rows="1" cols="1" cellWidth="1010.0" cellHeight="457.0" border="true" id="primary">
+    <style borderStroke="0.7" markerStroke="5.0">
+     <font family="Comic Sans MS" size="90" />
+     <color background="0xFFFFFF" />
+    </style>
+    <shaper class="@Rectangular" cols="1" rows="1" />
+    <cell id="0" txtAlign="right,middle" imgAlign="left,middle" image="mango-resized.jpg">
+     <media type="PLAY_AUDIO" level="1" file="mango.mp3" />
+     <p>man__</p>
+    </cell>
+   </cells>
+   <cells rows="1" cols="1" cellWidth="370.0" cellHeight="405.0" border="true" id="answers">
+    <style>
+     <font family="Comic Sans MS" size="90" />
+     <color background="0xFFFFFF" />
+    </style>
+    <shaper class="@Rectangular" cols="1" rows="1" />
+    <cell>
+     <p>go</p>
+    </cell>
+   </cells>
+   <scramble times="31" primary="false" />
+   <layout position="AB" />
+  </activity>
+  <activity class="@text.WrittenAnswer" name="14" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style>
+      <color background="0xFFFFCC" />
+     </style>
+     <p>Escribe las letras que faltan para completar el nombre de la fruta o verdura.</p>
+    </cell>
+    <cell type="final">
+     <style>
+      <color background="0xFFFFCC" />
+     </style>
+     <p>¡Muy bien!</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="true" reportActions="false">
+    <container bgColor="0xFFFFCC">
+     <counters time="false" actions="false" score="false" />
+    </container>
+    <window bgColor="0xFFFFCC" border="true" />
+    <skin file="@simple.xml" />
+   </settings>
+   <cells rows="1" cols="1" cellWidth="654.0" cellHeight="457.0" border="true" id="primary">
+    <style>
+     <font family="Comic Sans MS" size="90" />
+     <color background="0xFFFFFF" />
+    </style>
+    <shaper class="@Rectangular" cols="1" rows="1" />
+    <cell id="0" txtAlign="left,middle" imgAlign="right,middle" image="piña-resized.jpg">
+     <media type="PLAY_AUDIO" level="1" file="piña.mp3" />
+     <p>__ña</p>
+    </cell>
+   </cells>
+   <cells rows="1" cols="1" cellWidth="353.0" cellHeight="409.0" border="true" id="answers">
+    <style>
+     <font family="Comic Sans MS" size="90" />
+     <color background="0xFFFFFF" />
+    </style>
+    <shaper class="@Rectangular" cols="1" rows="1" />
+    <cell>
+     <p>pi</p>
+    </cell>
+   </cells>
+   <scramble times="31" primary="false" />
+   <layout position="BA" />
+  </activity>
+  <activity class="@puzzles.DoublePuzzle" name="15" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style>
+      <color background="0xFFFFCC" />
+     </style>
+     <p>Completa el rompecabezas.</p>
+    </cell>
+    <cell type="final">
+     <style>
+      <color background="0xFFFFCC" />
+     </style>
+     <p>¡Muy bien!</p>
+    </cell>
+   </messages>
+   <settings margin="8" dragCells="true" report="true" reportActions="false">
+    <container bgColor="0xFFFFCC">
+     <counters time="false" actions="false" score="false" />
+    </container>
+    <window bgColor="0xFFFFCC" border="true" />
+    <skin file="@simple.xml" />
+   </settings>
+   <cells rows="2" cols="5" border="true" image="manzana-resized.jpg">
+    <style />
+    <shaper class="@ClassicJigSaw" cols="5" rows="2" />
+   </cells>
+   <scramble times="31" />
+   <layout position="AB" />
+  </activity>
+ </activities>
+ <mediaBag>
+  <media name="Calabaza-resized.jpg" file="calabaza-resized.jpg" />
+  <media name="mango-resized.jpg" file="mango-resized.jpg" />
+  <media name="manzana-resized.jpg" file="manzana-resized.jpg" />
+  <media name="piña-resized.jpg" file="pina-resized.jpg" />
+  <media name="Quelite-resized.jpg" file="quelite-resized.jpg" />
+  <media name="aguacate.mp3" file="aguacate.mp3" />
+  <media name="calabaza.mp3" file="calabaza.mp3" />
+  <media name="mango.mp3" file="mango.mp3" />
+  <media name="manzana.mp3" file="manzana.mp3" />
+  <media name="piña.mp3" file="pina.mp3" />
+  <media name="quelite.mp3" file="quelite.mp3" />
+  <media name="52.png" file="52.png" />
+  <media name="Aguacate.png" file="aguacate.png" />
+ </mediaBag>
+</JClicProject>
+
